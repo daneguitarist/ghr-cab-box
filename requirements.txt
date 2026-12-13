@@ -1,0 +1,8 @@
+# what we built and tested 0.8.2 with (Python 3.13); newer versions should work too
+numpy>=2.0
+scipy>=1.13
+pillow>=11.0        # with raqm (libraqm) only if you rebuild the boot screen (ghr_boot_glitch.py)
+capstone>=5.0
+keystone-engine>=0.9.2
+unicorn>=2.0        # for the screen-side checks (emulate_blit.py, selftest.py)
+fonttools>=4.0      # for the boot screen's zalgo text
